@@ -1,23 +1,19 @@
-import logo from './logo.svg';
-import './App.css';
+import AboutSection from "./AboutSection";
+import GallerySection from "./GallerySection";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="min-h-screen p-8 text-gray-200 flex bg-[#081018]">
+      {/* Left half empty (for desktop laptop layout) */}
+      <div className="w-1/2 pr-6">
+        {/* intentionally left blank to match assignment */}
+      </div>
+
+      {/* Right half: widgets */}
+      <div className="w-1/2 space-y-6">
+        <AboutSection />
+        <GallerySection />
+      </div>
     </div>
   );
 }
